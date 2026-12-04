@@ -1,0 +1,15 @@
+{
+  "name": "jhim-song-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "خادم توليد الأغاني لتطبيق الفنان Jhim",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "build": "node -e \"console.log('لا توجد خطوة بناء')\"",
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.17"
+  }
+}
